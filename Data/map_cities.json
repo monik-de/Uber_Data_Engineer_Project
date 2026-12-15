@@ -1,24 +1,24 @@
 [
   {
     "city_id": 1,
-    "city": "New York Add",
+    "city": "New York",
     "state": "NY",
     "region": "Northeast",
-    "Updated_at": "2026-12-14T22:17:33.721+00:00"
+    "Updated_at": "2026-12-14T22:11:33.721+00:00"
   },
   {
     "city_id": 2,
-    "city": "Las Vegas Add",
+    "city": "Las Vegas",
     "state": "LA",
     "region": "West",
-    "Updated_at": "2026-12-14T22:17:33.721+00:00"
+    "Updated_at": "2026-12-14T22:11:33.721+00:00"
   },
   {
     "city_id": 3,
-    "city": "Chicago Add",
+    "city": "Chicago",
     "state": "IL",
     "region": "Midwest",
-    "Updated_at": "2026-12-14T22:17:33.721+00:00"
+    "Updated_at": "2026-12-14T22:11:33.721+00:00"
   },
   {
     "city_id": 4,
